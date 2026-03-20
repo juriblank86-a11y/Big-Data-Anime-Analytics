@@ -1,0 +1,50 @@
+# =================================================================
+# Anime Analytics Big Data Pipeline - Requirements
+# =================================================================
+# Python Version: 3.11.9
+# Project: Alfatraining Projektarbeit Big Data Specialist
+# Author: Juri
+# Date: 2025-11-13
+#
+# Installation:
+#   pip install -r requirements.txt
+#
+# Prerequisites (install separately):
+#   - Java JDK 8 or 11 (required for PySpark)
+#     Windows: https://www.oracle.com/java/technologies/downloads/
+#     macOS: brew install openjdk@11
+#     Linux: sudo apt-get install openjdk-11-jdk
+#   - Set JAVA_HOME environment variable
+#
+# Tested on:
+#   - Windows 11 (Python 3.11.9)
+#   - macOS Sonoma (Python 3.11.9)
+#   - Ubuntu 22.04 (Python 3.11.9)
+# =================================================================
+
+# ================== Core Dependencies ==================
+# Data Processing & Analysis
+pandas>=2.0.0,<3.0.0
+numpy>=1.24.0,<2.0.0
+
+# ================== Big Data Processing ==================
+pyspark>=3.4.0,<4.0.0
+
+# ================== Visualization ==================
+# Static Charts
+matplotlib>=3.7.0,<4.0.0
+seaborn>=0.13.0,<1.0.0
+
+# Interactive Charts
+plotly>=5.15.0,<6.0.0
+
+# ================== Text Mining ==================
+wordcloud>=1.9.0,<2.0.0
+
+# ================== Graph Analytics ==================
+networkx>=3.0.0,<4.0.0
+
+# ================== Optional Dependencies ==================
+# Uncomment if needed:
+# kaleido>=0.2.1  # For Plotly static image export (PNG)
+# openpyxl>=3.1.0  # For Excel file support in pandas

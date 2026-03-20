@@ -1,0 +1,127 @@
+<mxfile host="Electron" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/28.1.2 Chrome/138.0.7204.243 Electron/37.4.0 Safari/537.36" version="28.1.2">
+  <diagram name="Anime Pipeline" id="hL_bGmKzHV2uPz-ag-fY">
+    <mxGraphModel dx="2066" dy="1201" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="58khGdW09IvHlOQ_I23A-1" value="1. DATA INGESTION" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#BBDEFB;strokeColor=#1976D2;fontSize=14;fontStyle=1;" parent="1" vertex="1">
+          <mxGeometry x="40" y="40" width="200" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="58khGdW09IvHlOQ_I23A-2" value="CSV Input&#xa;popular_anime.csv&#xa;28,607 Anime" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=15;fillColor=#BBDEFB;strokeColor=#1976D2;" parent="1" vertex="1">
+          <mxGeometry x="80" y="100" width="120" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="58khGdW09IvHlOQ_I23A-3" value="" style="endArrow=classic;html=1;strokeWidth=2;strokeColor=#1976D2;" parent="1" source="58khGdW09IvHlOQ_I23A-2" target="58khGdW09IvHlOQ_I23A-4" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="140" y="200" as="sourcePoint" />
+            <mxPoint x="140" y="250" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="58khGdW09IvHlOQ_I23A-4" value="Pandas&#xa;Data Cleaning" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#BBDEFB;strokeColor=#1976D2;" parent="1" vertex="1">
+          <mxGeometry x="80" y="220" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="58khGdW09IvHlOQ_I23A-5" value="2. ACID TRANSACTIONS" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#C8E6C9;strokeColor=#388E3C;fontSize=14;fontStyle=1;" parent="1" vertex="1">
+          <mxGeometry x="280" y="40" width="200" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="58khGdW09IvHlOQ_I23A-6" value="" style="endArrow=classic;html=1;strokeWidth=2;strokeColor=#388E3C;" parent="1" source="58khGdW09IvHlOQ_I23A-4" target="58khGdW09IvHlOQ_I23A-7" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="200" y="250" as="sourcePoint" />
+            <mxPoint x="300" y="140" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="58khGdW09IvHlOQ_I23A-7" value="SQLite&#xa;BEGIN TRANSACTION" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=15;fillColor=#C8E6C9;strokeColor=#388E3C;" parent="1" vertex="1">
+          <mxGeometry x="320" y="100" width="120" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="58khGdW09IvHlOQ_I23A-8" value="" style="endArrow=classic;html=1;strokeWidth=2;strokeColor=#388E3C;" parent="1" source="58khGdW09IvHlOQ_I23A-7" target="58khGdW09IvHlOQ_I23A-9" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="380" y="200" as="sourcePoint" />
+            <mxPoint x="380" y="250" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="58khGdW09IvHlOQ_I23A-9" value="6-Step Validation&#xa;Row Count | NULL&#xa;Data Type | Duplicates" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#C8E6C9;strokeColor=#388E3C;" parent="1" vertex="1">
+          <mxGeometry x="320" y="220" width="120" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="58khGdW09IvHlOQ_I23A-10" value="3. PYSPARK MAPREDUCE" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFE0B2;strokeColor=#F57C00;fontSize=14;fontStyle=1;" parent="1" vertex="1">
+          <mxGeometry x="520" y="40" width="240" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="58khGdW09IvHlOQ_I23A-11" value="" style="endArrow=classic;html=1;strokeWidth=2;strokeColor=#F57C00;" parent="1" source="58khGdW09IvHlOQ_I23A-9" target="58khGdW09IvHlOQ_I23A-12" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="440" y="260" as="sourcePoint" />
+            <mxPoint x="580" y="150" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="58khGdW09IvHlOQ_I23A-12" value="SparkSession" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#FFE0B2;strokeColor=#F57C00;fontSize=12;fontStyle=1;" parent="1" vertex="1">
+          <mxGeometry x="600" y="110" width="80" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="58khGdW09IvHlOQ_I23A-13" value="Job A&#xa;WordCount&#xa;791K Tokens" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFE0B2;strokeColor=#F57C00;fontSize=10;" parent="1" vertex="1">
+          <mxGeometry x="490" y="230" width="80" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="58khGdW09IvHlOQ_I23A-14" value="Job B&#xa;Genre&#xa;Co-Occur" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFE0B2;strokeColor=#F57C00;fontSize=10;" parent="1" vertex="1">
+          <mxGeometry x="580" y="230" width="80" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="58khGdW09IvHlOQ_I23A-15" value="Job C&#xa;Numeric&#xa;Agg" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFE0B2;strokeColor=#F57C00;fontSize=10;" parent="1" vertex="1">
+          <mxGeometry x="670" y="230" width="80" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="58khGdW09IvHlOQ_I23A-16" value="Job D&#xa;Zeit-Trend&#xa;Analyse" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFE0B2;strokeColor=#F57C00;fontSize=10;" parent="1" vertex="1">
+          <mxGeometry x="760" y="230" width="80" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="58khGdW09IvHlOQ_I23A-17" value="" style="endArrow=classic;html=1;strokeWidth=1;strokeColor=#F57C00;dashed=1;" parent="1" source="58khGdW09IvHlOQ_I23A-12" target="58khGdW09IvHlOQ_I23A-13" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="640" y="190" as="sourcePoint" />
+            <mxPoint x="530" y="230" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="58khGdW09IvHlOQ_I23A-18" value="" style="endArrow=classic;html=1;strokeWidth=1;strokeColor=#F57C00;dashed=1;" parent="1" source="58khGdW09IvHlOQ_I23A-12" target="58khGdW09IvHlOQ_I23A-14" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="640" y="190" as="sourcePoint" />
+            <mxPoint x="620" y="230" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="58khGdW09IvHlOQ_I23A-19" value="" style="endArrow=classic;html=1;strokeWidth=1;strokeColor=#F57C00;dashed=1;" parent="1" source="58khGdW09IvHlOQ_I23A-12" target="58khGdW09IvHlOQ_I23A-15" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="640" y="190" as="sourcePoint" />
+            <mxPoint x="710" y="230" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="58khGdW09IvHlOQ_I23A-20" value="" style="endArrow=classic;html=1;strokeWidth=1;strokeColor=#F57C00;dashed=1;" parent="1" source="58khGdW09IvHlOQ_I23A-12" target="58khGdW09IvHlOQ_I23A-16" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="680" y="190" as="sourcePoint" />
+            <mxPoint x="800" y="230" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="58khGdW09IvHlOQ_I23A-21" value="4. PERSISTENCE" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#E1BEE7;strokeColor=#7B1FA2;fontSize=14;fontStyle=1;" parent="1" vertex="1">
+          <mxGeometry x="400" y="560" width="200" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="58khGdW09IvHlOQ_I23A-22" value="" style="endArrow=classic;html=1;strokeWidth=2;strokeColor=#7B1FA2;" parent="1" source="58khGdW09IvHlOQ_I23A-14" target="58khGdW09IvHlOQ_I23A-23" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="620" y="290" as="sourcePoint" />
+            <mxPoint x="640" y="400" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="58khGdW09IvHlOQ_I23A-23" value="SQLite Export&lt;br&gt;7 Result Tables&lt;br&gt;method=&#39;multi&#39;" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=15;fillColor=#E1BEE7;strokeColor=#7B1FA2;fontSize=10;" parent="1" vertex="1">
+          <mxGeometry x="620" y="540" width="120" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="58khGdW09IvHlOQ_I23A-24" value="5. VISUALIZATION" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFCDD2;strokeColor=#C62828;fontSize=14;fontStyle=1;" parent="1" vertex="1">
+          <mxGeometry x="860" y="40" width="200" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="58khGdW09IvHlOQ_I23A-25" value="" style="endArrow=classic;html=1;strokeWidth=2;strokeColor=#C62828;" parent="1" source="58khGdW09IvHlOQ_I23A-23" target="58khGdW09IvHlOQ_I23A-26" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="690" y="440" as="sourcePoint" />
+            <mxPoint x="860" y="160" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="58khGdW09IvHlOQ_I23A-26" value="10 Chart Types&#xa;Word Cloud | Bar&#xa;Lollipop | Grouped&#xa;Pie | Line | Box&#xa;Scatter | Bubble&#xa;Heatmap" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFCDD2;strokeColor=#C62828;fontSize=10;" parent="1" vertex="1">
+          <mxGeometry x="900" y="110" width="140" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="58khGdW09IvHlOQ_I23A-27" value="" style="endArrow=classic;html=1;strokeWidth=2;strokeColor=#C62828;" parent="1" source="58khGdW09IvHlOQ_I23A-26" target="58khGdW09IvHlOQ_I23A-28" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="910" y="220" as="sourcePoint" />
+            <mxPoint x="910" y="280" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="58khGdW09IvHlOQ_I23A-28" value="5 KEY INSIGHTS&#xa;Quality-Inflation +24%&#xa;Studio Paradox +0.68&#xa;Genre Strategy&#xa;TV Risk-Reward&#xa;Score-Rank -0.97" style="shape=hexagon;perimeter=hexagonPerimeter2;whiteSpace=wrap;html=1;fixedSize=1;fillColor=#FFCDD2;strokeColor=#C62828;fontStyle=1;fontSize=10;" parent="1" vertex="1">
+          <mxGeometry x="910" y="290" width="160" height="120" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
